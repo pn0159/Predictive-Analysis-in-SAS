@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cryotherapy_means",
+  "source_file": "Cryotherapy_code.sas",
+  "source_blob_sha": "5ec71932230ce0be49b8f9e575c87a647dfb18b0",
+  "source_commit": "bc1cb9c58a29f2533b93e1ff6a1eb0e286329c2a",
+  "notes": "Cryotherapy dataset (95 patients, inline datalines) + PROC MEANS descriptive stats (n/mean/var/std, then per-variable min/max) exactly as written; no edits needed, script is fully self-contained."
+}

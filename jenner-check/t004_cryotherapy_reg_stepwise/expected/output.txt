@@ -1,0 +1,62 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                        Dependent Variable: result_of_treatment                                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        14.09205      4.69735     48.62    <.0001
+Error                  86         8.30795      0.09660                    
+Corrected Total        89        22.40000                                 
+
+Root MSE           0.31081    R-Square            0.6291
+Dependent Mean       0.53333    Adj R-Sq            0.6162
+Coeff Var         58.27723
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   1.68753         0.10136     16.65    <.0001
+time              1  -0.07718         0.01007     -7.66    <.0001
+age               1  -0.01219         0.00274     -4.44    <.0001
+type              1  -0.12580         0.04051     -3.11    0.0026
+
+            Summary of Stepwise Selection             
+
+    Step  Variable Entered/Removed  Variable    Pr > F
+--------  ------------------------  --------  --------
+       1  Entered                   time        <.0001
+       2  Entered                   age         <.0001
+       3  Entered                   type        0.0026
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                        Dependent Variable: result_of_treatment                                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        14.09205      4.69735     48.62    <.0001
+Error                  86         8.30795      0.09660                    
+Corrected Total        89        22.40000                                 
+
+Root MSE           0.31081    R-Square            0.6291
+Dependent Mean       0.53333    Adj R-Sq            0.6162
+Coeff Var         58.27723
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   1.68753         0.10136     16.65    <.0001
+age               1  -0.01219         0.00274     -4.44    <.0001
+time              1  -0.07718         0.01007     -7.66    <.0001
+type              1  -0.12580         0.04051     -3.11    0.0026
+
+               Summary of Backward Elimination               
+
+    Step  Variable Entered/Removed  Variable           Pr > F
+--------  ------------------------  ---------------  --------
+       1  Removed                   number_of_warts    0.7271
+       2  Removed                   sex                0.5891
+       3  Removed                   area               0.4633
+

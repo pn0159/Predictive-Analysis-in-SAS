@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cryotherapy_reg_full",
+  "source_file": "Cryotherapy_code.sas",
+  "source_blob_sha": "5ec71932230ce0be49b8f9e575c87a647dfb18b0",
+  "source_commit": "bc1cb9c58a29f2533b93e1ff6a1eb0e286329c2a",
+  "notes": "Cryotherapy dataset + full multiple linear regression model (result_of_treatment on all 6 predictors) with CLB/CLI/CLM confidence-limit options, verbatim from the source script."
+}
