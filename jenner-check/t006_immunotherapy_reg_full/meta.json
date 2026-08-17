@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_immunotherapy_reg_full",
+  "source_file": "Immunotherapy_code.sas",
+  "source_blob_sha": "ac7fb716557900f6bd1610278d5ba9cad083bfc5",
+  "source_commit": "bc1cb9c58a29f2533b93e1ff6a1eb0e286329c2a",
+  "notes": "Immunotherapy dataset + full multiple linear regression model (result_of_treatment on all 7 predictors) with CLB/CLI/CLM options, verbatim from the source script."
+}

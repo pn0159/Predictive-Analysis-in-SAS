@@ -1,0 +1,23 @@
+                                                The UNIVARIATE Procedure
+                                                     Variable:  sex
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  time
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  number_of_warts
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  type
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  area
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  induration_diameter
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  result_of_treatment

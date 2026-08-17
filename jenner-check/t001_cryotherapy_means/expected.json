@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T11:46:27Z",
+  "_captured_run_id": "r_7cde12c2327f4c688afa2a54f13a7bbe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Cryotheraphy (90 rows, 7 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

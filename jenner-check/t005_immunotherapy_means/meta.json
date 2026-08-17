@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_immunotherapy_means",
+  "source_file": "Immunotherapy_code.sas",
+  "source_blob_sha": "ac7fb716557900f6bd1610278d5ba9cad083bfc5",
+  "source_commit": "bc1cb9c58a29f2533b93e1ff6a1eb0e286329c2a",
+  "notes": "Immunotherapy dataset (95 patients, 8 attributes incl. induration_diameter) + PROC MEANS descriptive stats, verbatim from the source script."
+}
